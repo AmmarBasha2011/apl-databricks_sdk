@@ -1,18 +1,19 @@
 {
-  "name": "databricks_sdk",
-  "version": "1.0.0",
-  "title": "مكتبة databricks_sdk للغة APL",
-  "description": "حزمة داتابريكس. كلمات عربية للغة APL تلف حزمة databricks.sdk.",
-  "entry": "databricks_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "databricks-sdk"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "databricks_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-databricks_sdk"
+ "name": "databricks_sdk",
+ "version": "1.0.0",
+ "title": "مكتبة databricks_sdk للغة APL",
+ "description": "حزمة داتابريكس. كلمات عربية للغة APL تلف حزمة databricks.sdk.",
+ "entry": "databricks_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "databricks-sdk"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "databricks_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-databricks_sdk",
+ "package": "databricks"
 }
